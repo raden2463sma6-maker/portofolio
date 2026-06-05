@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Raden Zhafran Maliki</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#4c1d95);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    max-width:1100px;
+    width:100%;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border-radius:30px;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+.header{
+    text-align:center;
+    padding:60px 20px;
+    color:white;
+    background:linear-gradient(135deg,#06b6d4,#7c3aed);
+}
+
+.avatar{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    margin:auto;
+    margin-bottom:20px;
+    background:white;
+    color:#7c3aed;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+    font-weight:700;
+    box-shadow:0 0 25px rgba(255,255,255,0.4);
+}
+
+.header h1{
+    font-size:2.8rem;
+}
+
+.header p{
+    margin-top:10px;
+    opacity:0.9;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border-radius:20px;
+    padding:25px;
+    color:white;
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(124,58,237,0.4);
+}
+
+.card h2{
+    color:#22d3ee;
+    margin-bottom:15px;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card ul li{
+    margin:10px 0;
+}
+
+.card ul li::before{
+    content:"✦ ";
+    color:#22d3ee;
+}
+
+.footer{
+    text-align:center;
+    color:white;
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="avatar">RZ</div>
+        <h1>Raden Zhafran Maliki</h1>
+        <p>Personal Portfolio Website</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>📍 Alamat</h2>
+            <p>
+                Pasartanahtinggi,<br>
+                Jawa Barat, Indonesia
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>💼 Pekerjaan</h2>
+            <p>Web Developer & Freelancer</p>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Hobi</h2>
+            <ul>
+                <li>Coding</li>
+                <li>Gaming</li>
+                <li>Membaca Buku</li>
+                <li>Olahraga</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>👤 Tentang Saya</h2>
+            <p>
+                Halo, saya Raden Zhafran Maliki. Saya memiliki minat
+                dalam dunia teknologi, pengembangan website, dan desain
+                digital. Saya senang belajar hal baru dan menciptakan
+                solusi kreatif melalui teknologi.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Raden Zhafran Maliki • All Rights Reserved
+    </div>
+
+</div>
+
+</body>
+</html>
